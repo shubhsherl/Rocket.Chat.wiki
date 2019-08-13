@@ -1,9 +1,8 @@
-{% capture pullNo %}8{% endcapture %}
 ## Articles package
 `app/articles` contains the server-side modification code to integrate Ghost in Rocket.chat.
 
 ### Files Added
-1. [app/articles/server/api/api.js](https://github.com/shubhsherl/Rocket.Chat/pull/{{pullNo}}/files#diff-aa988fb4587b4c3bdae5e1195c9562c7)  
+1. [app/articles/server/api/api.js](https://github.com/shubhsherl/Rocket.Chat/pull/8/files#diff-aa988fb4587b4c3bdae5e1195c9562c7)  
 Restivus for creating incoming callbacks for announcing post for published articles. Announcement token is used to verify the callbacks from the correct server(similar to the incoming callback in RC). `[processWebhookMessage](https://github.com/RocketChat/Rocket.Chat/blob/develop/app/lib/server/functions/processWebhookMessage.js)` is used to send message in the announcing room with the message received from Ghost server.
 
 2. [app/articles/server/methods/admin.js](https://github.com/shubhsherl/Rocket.Chat/pull/8/files#diff-ac62746cd539de6e7e06a7b5b5eb084b)   
